@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O’sulloc Tea Museum</title>
+
+
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/all.css">
+
+  <style>
+    .img-osulloc {
+      width: 100%;
+      height: 100vh;
+      object-position: center;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 36px;
+      font-weight: bold;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s ease;
+      scroll-margin-top: 90px;
+    }
+
+    section:hover {
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #17a2b8;
+    }
+
+    section p {
+      text-align: justify;
+      font-size: 16px;
+    }
+
+    section ul {
+      padding-left: 20px;
+    }
+
+    section li {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+
+    #sejarah,
+    #pengunjung,
+    #keunikan {
+      background-color: rgb(222, 241, 243);
+      padding-top: 60px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e9ecef;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      <i class="fas fa-heart mr-2"></i>Saranghae Jeju
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="index.html"><i class="fas fa-home mr-1"></i>Beranda</a>
+        </li>
+
+       <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <i class="fas fa-map-marked-alt mr-1 text-light"></i> Destinasi
+          </a>
+
+      <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <a class="dropdown-item" href="index2.html">
+        <i class="fas fa-mountain mr-2 text-info"></i>Gunung Hallasan
+        </a>
+        <div class="dropdown-divider"></div>
+  
+        <a class="dropdown-item" href="index3.html">
+        <i class="fas fa-sun mr-2 text-warning"></i>Seongsan Ilchulbong (Sunrise Peak)
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="index4.html">
+        <i class="fas fa-water mr-2 text-primary"></i>Manjanggul Lava Tube
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="index5.html">
+        <i class="fas fa-water mr-2 text-success"></i>Jeongbang Waterfall
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="index6.html">
+        <i class="fas fa-leaf mr-2 text-success"></i>O'Sulloc Tea Museum
+        </a>
+  </div>
+</li>
+
+<li class="nav-item">
+  <a class="nav-link" href="index8.html">
+    <i class="fas fa-info-circle mr-1"></i>Tentang
+  </a>
+</li>
+
+<li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <i class="fas fa-compass mr-1 text-light"></i> Explore
+          </a>
+
+      <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <a class="dropdown-item" href="#sejarah">
+        <i class="fas fa-book mr-2 text-info"></i>Sejarah
+        </a>
+        <div class="dropdown-divider"></div>
+  
+        <a class="dropdown-item" href="#pengunjung">
+        <i class="fas fa-user mr-2 text-warning"></i>Pengunjung
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="#keunikan">
+        <i class="fas fa-water mr-2 text-primary"></i>Keunikan
+        </a>
+        <div class="dropdown-divider"></div>
+        </li>
+</ul>
+
+        <button class="btn btn-dark" data-toggle="modal" data-target="#loginModal">
+        <i class="fas fa-user mr-1"></i>Login
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= MODAL LOGIN ================= -->
+<div class="modal fade" id="loginModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Login Pengunjung</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" class="form-control">
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button class="btn btn-success btn-block">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= GAMBAR ================= -->
+<p align="center">
+  <img src="img/Osulloc-Tea-Museum.jpeg" class="img-osulloc">
+</p>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <h1>O’sulloc Tea Museum</h1>
+  <p>Wisata Budaya Teh Korea di Pulau Jeju</p>
+</header>
+
+<!-- ================= KONTEN ================= -->
+<section id="sejarah">
+  <h2>Sejarah O’sulloc Tea Museum</h2>
+  <p>
+    <strong>O’sulloc Tea Museum</strong> adalah museum teh yang terletak
+    di bagian barat Pulau Jeju, Korea Selatan.
+    Museum ini didirikan oleh perusahaan
+    <strong>Amorepacific</strong> pada tahun
+    <strong>2001</strong> dengan tujuan memperkenalkan
+    budaya teh tradisional Korea kepada masyarakat luas.
+  </p>
+
+  <p>
+    Museum ini dikelilingi oleh perkebunan teh hijau O’sulloc
+    yang terkenal sebagai salah satu penghasil teh hijau
+    berkualitas tinggi di Korea Selatan.
+    Pengunjung dapat mempelajari sejarah teh Korea,
+    proses pengolahan teh, serta filosofi minum teh.
+  </p>
+
+  <p>
+    O’sulloc Tea Museum menjadi simbol keberhasilan
+    pengembangan industri teh modern
+    yang berpadu dengan nilai budaya tradisional Korea.
+  </p>
+</section>
+
+<section id="pengunjung">
+  <h2>Jumlah Pengunjung</h2>
+  <p>
+    O’sulloc Tea Museum merupakan salah satu destinasi
+    wisata budaya paling populer di Pulau Jeju.
+  </p>
+
+  <p>
+    Setiap tahunnya, museum ini dikunjungi oleh sekitar
+    <strong>1,5 hingga 2 juta pengunjung</strong>,
+    baik wisatawan lokal maupun mancanegara.
+    Musim semi dan musim panas menjadi waktu favorit
+    untuk berkunjung.
+  </p>
+</section>
+
+<section id="keunikan">
+  <h2>Keunikan O’sulloc Tea Museum</h2>
+  <ul>
+    <li>Museum teh terbesar dan paling terkenal di Korea Selatan</li>
+    <li>Dikelilingi perkebunan teh hijau yang luas</li>
+    <li>Menampilkan sejarah dan budaya teh Korea</li>
+    <li>Kafe teh dengan menu khas O’sulloc</li>
+    <li>Spot foto populer dengan panorama alam Jeju</li>
+  </ul>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>&copy; 2026 Wisata Jeju Island | O’sulloc Tea Museum</p>
+</footer>
+
+<!-- JS -->
+<script src="js/jquery-3.4.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="js/all.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Jeju Island</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/all.css">
+
+    <style>
+a.text-decoration-none {
+  display: block;
+}
+
+a.text-decoration-none .card {
+  transition: 
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    filter 0.35s ease;
+}
+
+a.text-decoration-none:hover .card {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+  filter: brightness(1.05);
+}
+
+a.text-decoration-none .card img {
+  transition: transform 0.4s ease;
+}
+
+a.text-decoration-none:hover .card img {
+  transform: scale(1.08);
+}
+</style>
+</head>
+
+<body>
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      <i class="fas fa-heart mr-2"></i>Saranghae Jeju
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#"><i class="fas fa-home mr-1"></i>Beranda</a>
+        </li>
+
+       <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <i class="fas fa-map-marked-alt mr-1 text-light"></i> Destinasi
+          </a>
+
+      <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <a class="dropdown-item" href="#hallasan">
+        <i class="fas fa-mountain mr-2 text-info"></i>Gunung Hallasan
+        </a>
+        <div class="dropdown-divider"></div>
+  
+        <a class="dropdown-item" href="#seongsan">
+        <i class="fas fa-sun mr-2 text-warning"></i>Seongsan Ilchulbong (Sunrise Peak)
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="#manjanggul">
+        <i class="fas fa-water mr-2 text-primary"></i>Manjanggul Lava Tube
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="#jeongbang">
+        <i class="fas fa-water mr-2 text-success"></i>Jeongbang Waterfall
+        </a>
+        <div class="dropdown-divider"></div>
+
+        <a class="dropdown-item" href="#tea">
+        <i class="fas fa-leaf mr-2 text-success"></i>O'Sulloc Tea Museum
+        </a>
+  </div>
+</li>
+
+<li class="nav-item">
+  <a class="nav-link" href="index8.html">
+    <i class="fas fa-info-circle mr-1"></i>Tentang
+  </a>
+</li>
+
+ <li class="nav-item active">
+  <a class="nav-link" href="#explore">
+    <i class="fas fa-compass mr-1"></i>Explore
+  </a>
+        </li>
+</ul>
+
+      <button class="btn btn-dark" data-toggle="modal" data-target="#loginModal">
+        <i class="fas fa-user mr-1"></i>Login
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= MODAL LOGIN ================= -->
+<div class="modal fade" id="loginModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Login Pengunjung</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" class="form-control">
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button class="btn btn-success btn-block">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SLIDER ================= -->
+<div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/peta-jeju-island.jpeg" class="d-block w-100" alt="">
+    </div>
+  </div>
+</div>
+
+<!-- ================= DESTINASI ================= -->
+<div class="container text-center mt-5">
+  <h2>Destinasi Wisata Utama <span class="badge badge-info">Jeju</span></h2>
+
+  <div class="row mt-4 justify-content-center">
+
+    <!-- Hallasan -->
+    <div class="col-md-4 mb-4">
+      <a href="index2.html" class="text-dark text-decoration-none">
+        <div class="card" id="hallasan">
+          <img src="img/icon-hallasan.jpeg" class="card-img-top">
+          <div class="card-body">
+            <p>Ikon nomor 1 Jeju dan gunung tertinggi di Korea Selatan.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Seongsan -->
+    <div class="col-md-4 mb-4">
+      <a href="index3.html" class="text-dark text-decoration-none">
+        <div class="card" id="seongsan">
+          <img src="img/icon-sunrise.jpeg" class="card-img-top">
+          <div class="card-body">
+            <p>Sunrise Peak paling terkenal, Situs Warisan Dunia UNESCO.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Manjanggul -->
+    <div class="col-md-4 mb-4">
+      <a href="index4.html" class="text-dark text-decoration-none">
+        <div class="card" id="manjanggul">
+          <img src="img/icon-manjanggul.png" class="card-img-top">
+          <div class="card-body">
+            <p>Gua lava alami terpanjang, UNESCO Global Geopark.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Jeongbang -->
+    <div class="col-md-6 mb-4">
+      <a href="index5.html" class="text-dark text-decoration-none">
+        <div class="card" id="jeongbang">
+          <img src="img/icon-waterfall.jpeg" class="card-img-top">
+          <div class="card-body">
+            <p>Air terjun unik yang langsung jatuh ke laut.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Tea Museum -->
+    <div class="col-md-6 mb-4">
+      <a href="index6.html" class="text-dark text-decoration-none">
+        <div class="card" id="tea">
+          <img src="img/icon-tea-museum.jpeg" class="card-img-top">
+          <div class="card-body">
+            <p>Museum teh paling sering dikunjungi di Jeju.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= JUMBOTRON ================= -->
+<div class="jumbotron mt-5"  id="explore">
+  <div class="container text-center">
+    <h1 class="display-4">Explore Jeju Culture</h1>
+    <p class="lead">Menjelajahi Budaya Keindahan Pulau Jeju</p>
+    <hr>
+    <div>
+    <a href="index7.html" class="text-dark text-decoration-none">
+    <button class="btn btn-info btn-lg">Mulai Jelajah </button>
+    </div>
+    </a>
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center bg-dark text-light p-3">
+  <p>&copy; 2026 Wisata Jeju Island</p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="js/jquery-3.4.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="js/all.js"></script>
+
+<script>
+  $('.carousel').carousel({
+    interval: 3000
+  })
+</script>
+
+</body>
+</html>
